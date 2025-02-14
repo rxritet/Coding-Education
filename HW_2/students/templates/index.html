@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>HomeWork</title>
+</head>
+<body>
+    <h1>HW_2</h1>
+    <table>
+    <thead>
+    <tr>
+        <td>ID</td>
+        <td>NAME</td>
+        <td>SURNAME</td>
+        <td>MAJOR</td>
+        <td>YEARS</td>
+        <td>FACULTY</td>
+    </tr>
+    </thead>
+    <tbody>
+    {% for student in students %}
+        <tr>
+            <td>{{ student.id }}</td>
+            <td>{{ student.name }}</td>
+            <td>{{ student.surname }}</td>
+            <td>{{ student.major }}</td>
+            <td>{{ student.years_of_study }}</td>
+            <td>{{ student.faculty }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+    </table>
+</body>
+</html>
