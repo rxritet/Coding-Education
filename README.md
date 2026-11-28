@@ -1,16 +1,16 @@
 # Solana coursework
 
-Projects and reports are arranged in separate folders by assignment week. Each Anchor project can be installed and built from its own directory.
+Projects and reports are arranged by assignment week. Folder names use two-digit week numbers so GitHub lists them in course order, and each project sits directly in its week folder.
 
 | Week | Contents |
 | --- | --- |
-| 1 | Assignments 1 and 2 report |
-| 2 | Solana wallet CLI and assignment 3 report |
-| 4 | First Solana program and assignment 4 report |
-| 5 | Counter PDA program and assignment 5 report |
-| 6 | On-chain profile program and assignment 6 report |
-| 8 | Simple vault foundation: vault and user cards |
-| 9 | Simple vault deposits and share tokens |
+| 01 | Assignments 1 and 2 report |
+| 02 | Solana wallet CLI and assignment 3 report |
+| 04 | First Solana program and assignment 4 report |
+| 05 | Counter PDA program and assignment 5 report |
+| 06 | On-chain profile program and assignment 6 report |
+| 08 | Simple vault foundation: vault and user cards |
+| 09 | Simple vault deposits and share tokens |
 | 10 | Simple vault withdrawals and share burning |
 | 11 | Raydium devnet CLMM pool setup |
 | 12–13 | Raydium CPI swaps and concentrated liquidity positions |
