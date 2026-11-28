@@ -13,5 +13,6 @@ Projects and reports are arranged in separate folders by assignment week. Each A
 | 9 | Simple vault deposits and share tokens |
 | 10 | Simple vault withdrawals and share burning |
 | 11 | Raydium devnet CLMM pool setup |
+| 12–13 | Raydium CPI swaps and concentrated liquidity positions |
 
 Weeks without a row do not have project files in this repository yet. Build output, dependency folders, local keys, generated pool addresses, and ZIP archives are excluded from Git.
