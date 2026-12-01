@@ -85,13 +85,14 @@ Frontend-Education/
 Клонировать репозиторий:
 
 ```bash
-git clone https://github.com/rxritet/Frontend-Education.git
+git clone https://github.com/rxritet/Coding-Education.git
+cd Coding-Education/frontend
 ```
 
 Для лаб с полноценным Vite-проектом (например, `5 lab`):
 
 ```bash
-cd "5 lab"
+cd Lab_05
 npm install
 npm run dev
 ```
