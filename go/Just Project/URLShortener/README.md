@@ -64,5 +64,5 @@ TOKEN=$(curl -s -X POST http://localhost:8080/login \
 curl -X POST http://localhost:8080/shorten \
   -H "Authorization: Bearer $TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"url":"https://github.com/rxritet/GoLang-Education"}'
+  -d '{"url":"https://github.com/rxritet/Coding-Education"}'
 ```
