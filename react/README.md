@@ -10,7 +10,7 @@
 
 ---
 
-## 🌟 Финальный проект — [ветка `master`](https://github.com/rxritet/React-Education/tree/master)
+## 🌟 Финальный проект — [Book App](./book-app/)
 
 **Book App** — полноценное SPA-приложение для управления книгами.
 
@@ -21,15 +21,14 @@
 
 ```bash
 # Запуск финального проекта
-git checkout master
-cd my-app
+cd book-app/my-app
 npm install
 npm run dev
 ```
 
 ---
 
-## 📂 Домашние задания — ветка `main`
+## 📂 Домашние задания
 
 | Папка | Тема | Ключевые концепции |
 |---|---|---|
