@@ -34,8 +34,8 @@ thirdproject/
 ## Запуск
 
 ```bash
-git clone https://github.com/rxritet/GoLang-Education/tree/main/BookManager
-cd BookManager
+git clone https://github.com/rxritet/Coding-Education.git
+cd "Coding-Education/go/Just Project/BookManager"
 go run .
 ```
 
